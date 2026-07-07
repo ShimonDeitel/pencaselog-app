@@ -1,0 +1,44 @@
+{
+  "identifier" : "PenCaseLog",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "pencaselog_pro_group",
+      "localizations" : [],
+      "name" : "PenCaseLog Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "1.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "pencaselog_pro_monthly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlock Ink-pairing history and cleaning-schedule reminders",
+              "displayName" : "PenCaseLog Pro",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.shimondeitel.pencaselog.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "PenCaseLog Pro Monthly",
+          "subscriptionGroupID" : "pencaselog_pro_group",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
